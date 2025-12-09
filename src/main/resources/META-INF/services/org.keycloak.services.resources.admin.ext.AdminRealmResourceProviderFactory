@@ -1,1 +1,1 @@
-site.aoba.keycloak.turnstile.webauthn.WebAuthnAdminResourceProviderFactory
+site.aoba.keycloak.webauthn.WebAuthnAdminResourceProviderFactory
